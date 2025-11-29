@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", Arial, sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #0d1b2a, #000);
+    color: #eee;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #9cdcff;
+}
+
+#selectorFecha {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #1e6091;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #52b2ff;
+}
+
+#contenedor-apod {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 15px;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+#parteImagen {
+    margin: 20px 0;
+    text-align: center;
+}
+
+#parteImagen img,
+#parteImagen iframe {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #0008;
+}
+
+#botonFavoritos {
+    display: block;
+    margin: 20px auto 0;
+    background: #ffb703;
+    color: #000;
+}
+
+#botonFavoritos:hover {
+    background: #ffd36b;
+}
+
+
+#listaFavoritos {
+    margin: 40px auto;
+    max-width: 700px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    backdrop-filter: blur(3px);
+}
+
+#lista>div {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 10px;
+    border-radius: 8px;
+    margin: 10px 0;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+#lista>div:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+
+label,
+#selectorFecha,
+button {
+    font-size: 1.1rem;
+}
+
+label {
+    margin-right: 10px;
+}
+
+body>label,
+body>input,
+body>button {
+    display: inline-block;
+    margin: 5px;
+}
+
+/* Par
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    button,
+    input {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    body>label {
+        display: block;
+    }
+}
